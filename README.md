@@ -8,4 +8,3 @@ I’m primarily a wet-lab biochemist, actively building strong computational ski
 
 #### 🚀 Currently expanding into: Multi-omics data integration and Method development at the interface of wet-lab and computation.  
 
-*Outside the lab, I enjoy photography, hiking, and exploring new places.*
